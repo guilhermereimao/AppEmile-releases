@@ -1,8 +1,8 @@
 {
-    "version": "2.15.0",
-    "releasedAt": "2026-12-04T16:37:20.422773Z",
-    "notes": "SuperGestor 2.15.0: telas de Produtos e Estoque mais rápidas com catálogos grandes (~6000 produtos); produto com estoque zerado não aparece mais como vencido na Validade.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.15.0.zip",
-    "sha256": "eed9398bfe767c6ca844ec6ff436caf68e36cefd5be132e14cc55bf628cdc437",
+    "version": "2.16.0",
+    "releasedAt": "2026-12-04T17:04:19.247028Z",
+    "notes": "SuperGestor 2.16.0: Ler Ficha de Prateleira pela foto (IA lê, app confere os códigos e você revisa antes de aplicar na validade); ficha impressa no modelo da loja; caixa só soma dinheiro na gaveta; PDV não grava venda em dobro; promoções viram à meia-noite; outras correções.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.16.0.zip",
+    "sha256": "910ad6c075b00b894b84000c59a2ef804a421f5a9782edafbe2099cd596946bf",
     "mandatory": false
 }
