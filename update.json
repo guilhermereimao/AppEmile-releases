@@ -1,8 +1,8 @@
 {
-    "version": "2.21.0",
-    "releasedAt": "2026-12-04T22:23:19.966610Z",
-    "notes": "SuperGestor 2.21.0: produto na Validade sem cadastro completo. Novo botão 'Adicionar validade': bipe o código, diga a data e a quantidade (o sistema procura no estoque, no catálogo da loja e na internet; produto novo entra como cadastro rápido). Várias datas por produto, 'Nova data' no leitor e na Blitz, ficha por foto cadastra o que não achou. Receber compra pede a validade de cada item. Catálogo → Estoque pergunta quantidade e validade. Cadastrar produto com modo Rápido e busca no catálogo da loja primeiro.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.21.0.zip",
-    "sha256": "63a8f7e7dc996dce000a4cf4f283640fa6f40dce8e50096afc4490d51bbace5f",
+    "version": "2.22.0",
+    "releasedAt": "2026-12-04T22:44:45.226002Z",
+    "notes": "SuperGestor 2.22.0: mais tarefas viraram 'bipa e confirma'. Mudar preço (bipa, digita o novo, imprime a etiqueta). Etiqueta da gôndola do estoque, com 'Preços que mudaram hoje'. Consultar produto com preço grande, estoque, onde fica e validade. Caixa: vender código não cadastrado como avulso, janelas grandes para cancelar (motivo com um toque) e Abrir caixa sugere o troco da última vez. Bater ponto com um botão grande da próxima batida.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.22.0.zip",
+    "sha256": "16a57aebcbbdd3d550249e0c74f51c03088c1c3da99f08da9c1fa35ebd012d0e",
     "mandatory": false
 }
