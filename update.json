@@ -1,8 +1,8 @@
 {
-    "version": "2.17.0",
-    "releasedAt": "2026-12-04T17:09:45.555355Z",
-    "notes": "SuperGestor 2.17.0: a IA Gestão consulta o app inteiro (vendas, caixas, clientes, compras, equipe, turnos, avisos...) respeitando o perfil de cada um, e só cadastra algo com confirmação e senha (PIN). Inclui a leitura da Ficha de Prateleira por foto e as correções da 2.16.0.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.17.0.zip",
-    "sha256": "e2722dee4ee88efe1baeafed7c0096fcd997a7dbc1519a319e4185fa09c4bd39",
+    "version": "2.19.1",
+    "releasedAt": "2026-12-04T17:54:22.019009Z",
+    "notes": "SuperGestor 2.19.1: Modo Fácil (tela Início com botões grandes, menu simples, letra maior); câmera focada em código de barras (lente principal, foco no centro, zoom, lanterna, lê no iPhone); foto da ficha com revisão e confirmação antes de salvar; avisos de validade no Telegram por horário e setor, com bot; correções de devolução, fiado, caixa e preços digitados com milhar.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.19.1.zip",
+    "sha256": "334ace7bebc63949b791ed11f207d8b0a3662b5cc03714df84e6ab6e0e09da5c",
     "mandatory": false
 }
