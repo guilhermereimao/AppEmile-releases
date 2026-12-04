@@ -1,8 +1,8 @@
 {
-    "version": "2.19.2",
-    "releasedAt": "2026-12-04T20:35:49.218379Z",
-    "notes": "SuperGestor 2.19.2: servidor mais estável — a lista de produtos não carrega mais todas as fotos de uma vez (app e celulares bem mais leves); clicar na janela do servidor não trava mais o sistema; o PC não entra em suspensão; se o servidor cair, volta sozinho em 3 s; registro de erros em ProgramData\\SuperGestor\\logs. Inclui tudo da 2.19.1 (Modo Fácil, câmera melhor, foto da ficha com revisão, Telegram).",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.19.2.zip",
-    "sha256": "004684fa4e4c3463a559f041f49dcea38d91ba805ca90ae1d50ecd0610bf3758",
+    "version": "2.20.0",
+    "releasedAt": "2026-12-04T21:25:22.575105Z",
+    "notes": "SuperGestor 2.20.0: devolução não devolve mais em dobro; não vende com caixa fechado; receber fiado em parte, entrando no caixa, com recibo; limite padrão de fiado para cliente novo; fechamento de caixa contando nota por nota com 'Sobrando/Faltando'; Leitura X, Z e Resumo com todas as vendas e sem as canceladas; mais segurança (importação só para gerente); app e servidor mais leves; Validade e foto da ficha mais fáceis; mensagens de erro em português simples.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.20.0.zip",
+    "sha256": "52ddbd512ae668a524d5b5f5d99f891a8ec813124c58275b3a532b400ea71443",
     "mandatory": false
 }
