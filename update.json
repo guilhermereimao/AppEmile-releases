@@ -1,8 +1,8 @@
 {
-    "version": "2.20.0",
-    "releasedAt": "2026-12-04T21:25:22.575105Z",
-    "notes": "SuperGestor 2.20.0: devolução não devolve mais em dobro; não vende com caixa fechado; receber fiado em parte, entrando no caixa, com recibo; limite padrão de fiado para cliente novo; fechamento de caixa contando nota por nota com 'Sobrando/Faltando'; Leitura X, Z e Resumo com todas as vendas e sem as canceladas; mais segurança (importação só para gerente); app e servidor mais leves; Validade e foto da ficha mais fáceis; mensagens de erro em português simples.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.20.0.zip",
-    "sha256": "52ddbd512ae668a524d5b5f5d99f891a8ec813124c58275b3a532b400ea71443",
+    "version": "2.21.0",
+    "releasedAt": "2026-12-04T22:23:19.966610Z",
+    "notes": "SuperGestor 2.21.0: produto na Validade sem cadastro completo. Novo botão 'Adicionar validade': bipe o código, diga a data e a quantidade (o sistema procura no estoque, no catálogo da loja e na internet; produto novo entra como cadastro rápido). Várias datas por produto, 'Nova data' no leitor e na Blitz, ficha por foto cadastra o que não achou. Receber compra pede a validade de cada item. Catálogo → Estoque pergunta quantidade e validade. Cadastrar produto com modo Rápido e busca no catálogo da loja primeiro.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.21.0.zip",
+    "sha256": "63a8f7e7dc996dce000a4cf4f283640fa6f40dce8e50096afc4490d51bbace5f",
     "mandatory": false
 }
