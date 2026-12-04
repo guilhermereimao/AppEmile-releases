@@ -1,8 +1,8 @@
 {
-    "version": "2.22.0",
-    "releasedAt": "2026-12-04T22:44:45.226002Z",
-    "notes": "SuperGestor 2.22.0: mais tarefas viraram 'bipa e confirma'. Mudar preço (bipa, digita o novo, imprime a etiqueta). Etiqueta da gôndola do estoque, com 'Preços que mudaram hoje'. Consultar produto com preço grande, estoque, onde fica e validade. Caixa: vender código não cadastrado como avulso, janelas grandes para cancelar (motivo com um toque) e Abrir caixa sugere o troco da última vez. Bater ponto com um botão grande da próxima batida.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.22.0.zip",
-    "sha256": "16a57aebcbbdd3d550249e0c74f51c03088c1c3da99f08da9c1fa35ebd012d0e",
+    "version": "2.23.0",
+    "releasedAt": "2026-12-04T22:51:25.725186Z",
+    "notes": "SuperGestor 2.23.0: Cartaz e Encarte mais diretos. 'Arroz 5kg 24,90' não sai mais como preço por quilo. Importar do Estoque usa o preço de oferta (de/por) e tem atalhos 'Produtos em oferta' e 'Preço mudou hoje'. Ajustes do cartaz ficam recolhidos para ver os cartazes logo. No Encarte, 'Pôr no encarte' já coloca a lista colada no encarte, e as janelas são grandes, do próprio sistema.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.23.0.zip",
+    "sha256": "1a9a7d227a69258b1dab2123395427123452b49578bd3de65179d68c003721f2",
     "mandatory": false
 }
