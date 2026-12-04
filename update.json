@@ -1,8 +1,8 @@
 {
-    "version": "2.19.1",
-    "releasedAt": "2026-12-04T17:54:22.019009Z",
-    "notes": "SuperGestor 2.19.1: Modo Fácil (tela Início com botões grandes, menu simples, letra maior); câmera focada em código de barras (lente principal, foco no centro, zoom, lanterna, lê no iPhone); foto da ficha com revisão e confirmação antes de salvar; avisos de validade no Telegram por horário e setor, com bot; correções de devolução, fiado, caixa e preços digitados com milhar.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.19.1.zip",
-    "sha256": "334ace7bebc63949b791ed11f207d8b0a3662b5cc03714df84e6ab6e0e09da5c",
+    "version": "2.19.2",
+    "releasedAt": "2026-12-04T20:35:49.218379Z",
+    "notes": "SuperGestor 2.19.2: servidor mais estável — a lista de produtos não carrega mais todas as fotos de uma vez (app e celulares bem mais leves); clicar na janela do servidor não trava mais o sistema; o PC não entra em suspensão; se o servidor cair, volta sozinho em 3 s; registro de erros em ProgramData\\SuperGestor\\logs. Inclui tudo da 2.19.1 (Modo Fácil, câmera melhor, foto da ficha com revisão, Telegram).",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.19.2.zip",
+    "sha256": "004684fa4e4c3463a559f041f49dcea38d91ba805ca90ae1d50ecd0610bf3758",
     "mandatory": false
 }
