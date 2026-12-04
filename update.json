@@ -1,8 +1,8 @@
 {
-    "version":  "2.14.1",
-    "releasedAt":  "2026-11-20T16:09:38.0492143Z",
-    "notes":  "SuperGestor 2.14.1: cartazes deixam de destacar atacado LEVE X POR Y quando o total nÃ£o representa economia em relaÃ§Ã£o ao preÃ§o normal. O editor avisa sobre promoÃ§Ãµes sem vantagem.",
-    "url":  "https://github.com/guilhermereimao/AppEmile-releases/releases/download/v2.14.1/SuperGestor-USER-2.14.1.zip",
-    "sha256":  "a7b9011957ee8ea863dc9f4c6f8928800ffe271bed4ea63f1485b168aff6e014",
-    "mandatory":  false
+    "version": "2.15.0",
+    "releasedAt": "2026-12-04T16:37:20.422773Z",
+    "notes": "SuperGestor 2.15.0: telas de Produtos e Estoque mais rápidas com catálogos grandes (~6000 produtos); produto com estoque zerado não aparece mais como vencido na Validade.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.15.0.zip",
+    "sha256": "eed9398bfe767c6ca844ec6ff436caf68e36cefd5be132e14cc55bf628cdc437",
+    "mandatory": false
 }
