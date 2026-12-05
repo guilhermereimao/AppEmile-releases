@@ -1,8 +1,8 @@
 {
-    "version": "2.27.1",
-    "releasedAt": "2026-12-05T16:25:23.133397Z",
-    "notes": "Encarte acha a foto no Estoque pelo nome. PDF do planograma sem nomes por cima uns dos outros. Inclui a 2.27.0: planograma com bipar e tocar, encarte com 3 botões grandes e atacado.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.1.zip",
-    "sha256": "293d9b4af90cad4b301307ccb6a6a4b6277d2a33fa163316e33f978e50e80b2a",
+    "version": "2.27.2",
+    "releasedAt": "2026-12-05T16:48:25Z",
+    "notes": "Planograma: botão \"Atualizar preços e nomes\" quando o cadastro muda. Encarte no celular com três botões grandes (Baixar imagem, Imprimir, WhatsApp).",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.2.zip",
+    "sha256": "f55f2e7903d0ef56f86e909e2227c8b6caa7e8506cdea36fcf4bed2a0c95ac8c",
     "mandatory": false
 }
