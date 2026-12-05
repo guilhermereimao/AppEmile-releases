@@ -1,8 +1,8 @@
 {
-    "version": "2.27.2",
-    "releasedAt": "2026-12-05T16:48:25Z",
-    "notes": "Planograma: botão \"Atualizar preços e nomes\" quando o cadastro muda. Encarte no celular com três botões grandes (Baixar imagem, Imprimir, WhatsApp).",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.2.zip",
-    "sha256": "f55f2e7903d0ef56f86e909e2227c8b6caa7e8506cdea36fcf4bed2a0c95ac8c",
+    "version": "2.27.3",
+    "releasedAt": "2026-12-05T17:21:30Z",
+    "notes": "Módulos desligados em Configurações não aparecem mais no Resumo da loja, na tela inicial do celular, no Início, na Ajuda nem nos botões entre telas.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.3.zip",
+    "sha256": "bbbc178ada559afbb3306d9325c122d5946eb5ee4e3516b2457e3399f8ab7ed3",
     "mandatory": false
 }
