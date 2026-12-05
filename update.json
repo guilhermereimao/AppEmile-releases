@@ -1,8 +1,8 @@
 {
-    "version": "2.26.0",
-    "releasedAt": "2026-12-05T15:41:32.364736Z",
-    "notes": "Cartaz de atacado: o preço do atacado agora é o grande (LEVE 3 POR R$ 24,00) e o preço da unidade vai menor embaixo. O nome do produto não some mais em cartaz apertado.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.26.0.zip",
-    "sha256": "d90782601a63f9d0cdbe5cf09903cae20714d761bb9db228a08aacc6df0c53f2",
+    "version": "2.27.0",
+    "releasedAt": "2026-12-05T16:02:38.081114Z",
+    "notes": "Planograma mais fácil: bipe o código, toque na prateleira e no produto para mudar, use produtos do Estoque. Encarte com 3 botões grandes e atacado no card.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.0.zip",
+    "sha256": "1ec43de70e0ad9af796f167a7dfd3c55a8f863c6a19857678fe2094172bb3b6a",
     "mandatory": false
 }
