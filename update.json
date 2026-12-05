@@ -1,8 +1,8 @@
 {
-    "version": "2.25.0",
-    "releasedAt": "2026-12-05T15:00:06.120008Z",
-    "notes": "Janela própria: fechou, desligou (ou deixe ligado em Configurações). Cartaz imprime em A4. Contas a pagar (novo). Servidor sem janela preta.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.25.0.zip",
-    "sha256": "62cd6670616bd975750ad13ed6d71d7da78972c6689ebe5aacf88ea3010130c8",
+    "version": "2.25.1",
+    "releasedAt": "2026-12-05T15:15:03.806010Z",
+    "notes": "Cartaz: o nome do produto não passa mais por cima da foto na impressão. Inclui a 2.25.0: janela própria (fechou, desligou), cartaz em A4, Contas a pagar.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.25.1.zip",
+    "sha256": "692a0ad8b1205ee09aca25e2bbfc44bda448ba5cc70062279441902cf883ffde",
     "mandatory": false
 }
