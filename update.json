@@ -1,8 +1,8 @@
 {
-    "version": "2.23.0",
-    "releasedAt": "2026-12-04T22:51:25.725186Z",
-    "notes": "SuperGestor 2.23.0: Cartaz e Encarte mais diretos. 'Arroz 5kg 24,90' não sai mais como preço por quilo. Importar do Estoque usa o preço de oferta (de/por) e tem atalhos 'Produtos em oferta' e 'Preço mudou hoje'. Ajustes do cartaz ficam recolhidos para ver os cartazes logo. No Encarte, 'Pôr no encarte' já coloca a lista colada no encarte, e as janelas são grandes, do próprio sistema.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.23.0.zip",
-    "sha256": "1a9a7d227a69258b1dab2123395427123452b49578bd3de65179d68c003721f2",
+    "version": "2.25.0",
+    "releasedAt": "2026-12-05T15:00:06.120008Z",
+    "notes": "Janela própria: fechou, desligou (ou deixe ligado em Configurações). Cartaz imprime em A4. Contas a pagar (novo). Servidor sem janela preta.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.25.0.zip",
+    "sha256": "62cd6670616bd975750ad13ed6d71d7da78972c6689ebe5aacf88ea3010130c8",
     "mandatory": false
 }
