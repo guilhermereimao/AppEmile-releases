@@ -1,8 +1,8 @@
 {
-    "version": "2.25.2",
-    "releasedAt": "2026-12-05T15:20:28.137515Z",
-    "notes": "Cartaz: a vírgula do preço não invade mais o nome do mercado, e o nome do produto não passa por cima da foto na impressão. Inclui a 2.25.0: janela própria, cartaz em A4, Contas a pagar.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.25.2.zip",
-    "sha256": "caa7ffa490e8cb11e98d4f24fa93b501185426c6fdac6b4c210a9c7c20a972ab",
+    "version": "2.26.0",
+    "releasedAt": "2026-12-05T15:41:32.364736Z",
+    "notes": "Cartaz de atacado: o preço do atacado agora é o grande (LEVE 3 POR R$ 24,00) e o preço da unidade vai menor embaixo. O nome do produto não some mais em cartaz apertado.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.26.0.zip",
+    "sha256": "d90782601a63f9d0cdbe5cf09903cae20714d761bb9db228a08aacc6df0c53f2",
     "mandatory": false
 }
