@@ -1,8 +1,8 @@
 {
-    "version": "2.27.3",
-    "releasedAt": "2026-12-05T17:21:30Z",
-    "notes": "Módulos desligados em Configurações não aparecem mais no Resumo da loja, na tela inicial do celular, no Início, na Ajuda nem nos botões entre telas.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.3.zip",
-    "sha256": "bbbc178ada559afbb3306d9325c122d5946eb5ee4e3516b2457e3399f8ab7ed3",
+    "version": "2.27.5",
+    "releasedAt": "2026-12-05T21:20:15Z",
+    "notes": "Cadastro de produtos no celular: formulário em tela cheia, um campo por linha, e filtros da lista sem cortar o texto.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.5.zip",
+    "sha256": "24a5a99987e4216a3a656c8a86a86b85c4aaa29f3a9548f150245f16598f5f82",
     "mandatory": false
 }
