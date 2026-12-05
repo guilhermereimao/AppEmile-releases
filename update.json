@@ -1,8 +1,8 @@
 {
-    "version": "2.25.1",
-    "releasedAt": "2026-12-05T15:15:03.806010Z",
-    "notes": "Cartaz: o nome do produto não passa mais por cima da foto na impressão. Inclui a 2.25.0: janela própria (fechou, desligou), cartaz em A4, Contas a pagar.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.25.1.zip",
-    "sha256": "692a0ad8b1205ee09aca25e2bbfc44bda448ba5cc70062279441902cf883ffde",
+    "version": "2.25.2",
+    "releasedAt": "2026-12-05T15:20:28.137515Z",
+    "notes": "Cartaz: a vírgula do preço não invade mais o nome do mercado, e o nome do produto não passa por cima da foto na impressão. Inclui a 2.25.0: janela própria, cartaz em A4, Contas a pagar.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.25.2.zip",
+    "sha256": "caa7ffa490e8cb11e98d4f24fa93b501185426c6fdac6b4c210a9c7c20a972ab",
     "mandatory": false
 }
