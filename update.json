@@ -1,8 +1,8 @@
 {
-    "version": "2.27.0",
-    "releasedAt": "2026-12-05T16:02:38.081114Z",
-    "notes": "Planograma mais fácil: bipe o código, toque na prateleira e no produto para mudar, use produtos do Estoque. Encarte com 3 botões grandes e atacado no card.",
-    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.0.zip",
-    "sha256": "1ec43de70e0ad9af796f167a7dfd3c55a8f863c6a19857678fe2094172bb3b6a",
+    "version": "2.27.1",
+    "releasedAt": "2026-12-05T16:25:23.133397Z",
+    "notes": "Encarte acha a foto no Estoque pelo nome. PDF do planograma sem nomes por cima uns dos outros. Inclui a 2.27.0: planograma com bipar e tocar, encarte com 3 botões grandes e atacado.",
+    "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.27.1.zip",
+    "sha256": "293d9b4af90cad4b301307ccb6a6a4b6277d2a33fa163316e33f978e50e80b2a",
     "mandatory": false
 }
