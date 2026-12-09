@@ -1,8 +1,8 @@
 {
-  "version": "2.32.0",
-  "notes": "- Crie um vídeo diretamente no Encarte com até seis ofertas. Leve preços, unidades e fotos para a campanha.\n- Reordene as ofertas, revise a validade e edite foto, locução e legendas antes de exportar. Os avisos levam ao campo que precisa de ajuste.\n- Retome automaticamente a edição pelo seu usuário. Ao reabrir um rascunho, confira os preços que mudaram no cadastro. Ao duplicar, escolha uma nova validade.\n- Ajuste velocidade e tom da locução, ouça uma prévia e salve, atualize ou copie seus perfis pessoais de voz. O ajuste de tom também funciona com a voz neural Faber.",
-  "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/01b822b00335ab9c1fbfb4cf30a19997d850f5db/pacotes/SuperGestor-USER-2.32.0.zip",
-  "sha256": "aeffc62db5641156e8fc87eb2dc403185762df934ea51a489c2eaba1e327b942",
-  "mandatory": false,
-  "releasedAt": "2026-12-09T22:41:21.690092+00:00"
+  "version": "2.33.0",
+  "releasedAt": "2026-12-09T23:31:17.495116+00:00",
+  "notes": "- Integração GR7 com acesso de leitura para gerência. Teste a conexão e gere relatórios de decisão, análise de produto e extração completa em Excel.\n- Busque um produto por nome, código ou código de barras e selecione o período para acompanhar faturamento, quantidade, preço médio e participação no total da loja.\n- Compare vendas por horário, data e dia da semana. O painel sinaliza valores sem horário e períodos sem base suficiente para calcular a participação.",
+  "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/6204f75a3762afbb58c8f7970751dc57dfea82a0/pacotes/SuperGestor-USER-2.33.0.zip",
+  "sha256": "16d45e362ab9ee86ad2caa06a8f2bfeda5b075f47a295fc2ee13147d7568d2bb",
+  "mandatory": false
 }
