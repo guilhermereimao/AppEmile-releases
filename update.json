@@ -1,8 +1,8 @@
 {
-  "version": "2.29.0",
-  "releasedAt": "2026-12-06T13:57:51+00:00",
-  "notes": "- Botão Gerar vídeo logo no topo do passo 3; fotos e texto do locutor ficam em \"Fotos e texto (opcional)\".\n- Foto do produto: Ctrl+V cola a imagem copiada de um site ou do WhatsApp, sem precisar baixar; botões Enviar foto, Colar e Tirar fundo em cada produto.\n- Ajustar foto: mostra antes e depois e remove o fundo liso no próprio computador. Produto sem fundo aparece flutuando no vídeo, com brilho e sombra.\n- Produto sem foto mostra uma sacola de oferta (antes repetia o nome); a vitrine final não deixa mais um produto sozinho na última linha.\n- Novo tema Cinema: visual de trailer (escuro e dourado, luz de filme, faixas pretas), cortes de impacto para Reels e TikTok (zoom, chicote, glitch, tremor de câmera) e trilha épica com BOOM nos cortes.\n- Meus modelos: a loja cria o próprio visual com imagem de fundo (também por Ctrl+V), cores, textos, fonte, efeitos e música, com prévia ao vivo. Fica salvo no servidor para os próximos vídeos.\n- Botão Instalar voz natural (gerência): baixa a voz de locutor uma vez e ela funciona sem internet.",
-  "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/main/pacotes/SuperGestor-USER-2.29.0.zip",
-  "sha256": "5f15891fc8a5fbc5073e6e402665fdfb5fe1e2d6e5ac451750fd272449736767",
+  "version": "2.30.0",
+  "releasedAt": "2026-12-09T10:27:50-03:00",
+  "notes": "- Voz natural Faber com Piper 1.9 no Windows x64 e pausas mais claras na locução de ofertas.\n- Catálogo padrão v11 com 146 produtos, disponível por download opcional dentro do aplicativo.",
+  "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/ceb83e2d91051ae5b526cea51933f4fe35baf985/pacotes/SuperGestor-USER-2.30.0.zip",
+  "sha256": "34a819ec25336a440520a73ba1f23141582bb7c760c2ebe573dc6768f304f1e8",
   "mandatory": false
 }
