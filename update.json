@@ -1,8 +1,8 @@
 {
-  "version": "2.31.0",
-  "releasedAt": "2026-12-09T21:49:26.377320+00:00",
-  "notes": "- Confira preço, unidade e validade antes de exportar e ajuste os preços da campanha sem alterar os produtos cadastrados.\n- Edite locução, pausas e legendas por cena. Ouça cada fala, acompanhe a prévia com áudio e baixe as legendas em SRT.\n- Preserve a locução na exportação, recupere lotes parciais e converta WebM em MP4 compatível para compartilhar.\n- Salve e duplique rascunhos. Escolha fotos do catálogo pelas miniaturas e aproveite a associação por código de barras.\n- Baixe e instale o Catálogo Oficial com fotos pelo Encarte, na aba Catálogo.",
-  "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/03369f12d7697ade23c70bda798a61a68795196e/pacotes/SuperGestor-USER-2.31.0.zip",
-  "sha256": "1e599abfc8a8833300b0822ace6d3c94fe5951ca63f02edd78097461d10108ac",
-  "mandatory": false
+  "version": "2.32.0",
+  "notes": "- Crie um vídeo diretamente no Encarte com até seis ofertas. Leve preços, unidades e fotos para a campanha.\n- Reordene as ofertas, revise a validade e edite foto, locução e legendas antes de exportar. Os avisos levam ao campo que precisa de ajuste.\n- Retome automaticamente a edição pelo seu usuário. Ao reabrir um rascunho, confira os preços que mudaram no cadastro. Ao duplicar, escolha uma nova validade.\n- Ajuste velocidade e tom da locução, ouça uma prévia e salve, atualize ou copie seus perfis pessoais de voz. O ajuste de tom também funciona com a voz neural Faber.",
+  "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/01b822b00335ab9c1fbfb4cf30a19997d850f5db/pacotes/SuperGestor-USER-2.32.0.zip",
+  "sha256": "aeffc62db5641156e8fc87eb2dc403185762df934ea51a489c2eaba1e327b942",
+  "mandatory": false,
+  "releasedAt": "2026-12-09T22:41:21.690092+00:00"
 }
