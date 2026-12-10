@@ -1,8 +1,8 @@
 {
-  "version": "2.33.0",
-  "releasedAt": "2026-12-09T23:31:17.495116+00:00",
-  "notes": "- Integração GR7 com acesso de leitura para gerência. Teste a conexão e gere relatórios de decisão, análise de produto e extração completa em Excel.\n- Busque um produto por nome, código ou código de barras e selecione o período para acompanhar faturamento, quantidade, preço médio e participação no total da loja.\n- Compare vendas por horário, data e dia da semana. O painel sinaliza valores sem horário e períodos sem base suficiente para calcular a participação.",
-  "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/6204f75a3762afbb58c8f7970751dc57dfea82a0/pacotes/SuperGestor-USER-2.33.0.zip",
-  "sha256": "16d45e362ab9ee86ad2caa06a8f2bfeda5b075f47a295fc2ee13147d7568d2bb",
+  "version": "2.34.0",
+  "releasedAt": "2026-12-10T17:50:30.740087+00:00",
+  "notes": "- Confira preços, custos e quantidades na prévia do CSV antes de importar. O cadastro rejeita valores inválidos e evita produtos duplicados.\n- O PDV e o Encarte reconhecem preços brasileiros com separador de milhares. As configurações de módulos só mudam após confirmar a gravação.\n- O painel e o Excel do GR7 usam as mesmas datas das tabelas atuais e arquivadas. O relatório identifica períodos sem cobertura.\n- A locução e as legendas usam o preço e a unidade da oferta. Escolha uma chamada por cena e deixe o vídeo ampliar o tempo de leitura quando necessário.\n- A Integração GR7 aparece no menu conforme o perfil de acesso.",
+  "url": "https://raw.githubusercontent.com/guilhermereimao/AppEmile-releases/e6025dbb3cea8f8ea64d9fd35263ce39053b5b7c/pacotes/SuperGestor-USER-2.34.0.zip",
+  "sha256": "0c29e67f9308a6053379d6829225c3cf44591a8081e39d42397fb06602d084e4",
   "mandatory": false
 }
